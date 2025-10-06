@@ -1,0 +1,59 @@
+Perfeito! Vamos começar com o *arquivo HTML básico* para o seu site *Fort Bet*, que exibe jogos e resultados em tempo real de forma simples:
+
+🔧 Exemplo de HTML simples: `index.html`
+
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Fort Bet - Jogos ao Vivo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #121212;
+      color: #fff;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      color: #00ff99;
+    }
+    .game {
+      background: #1e1e1e;
+      margin: 10px 0;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    .team {
+      font-weight: bold;
+    }
+    .score {
+      color: #00ff99;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎯 Fort Bet - Jogos em Tempo Real</h1>
+
+  <div class="game">
+    <div class="team">Brasil 🇧🇷 x Argentina 🇦🇷</div>
+    <div class="score">2 - 1</div>
+    <div class="status">Segundo Tempo - 67’</div>
+  </div>
+
+  <div class="game">
+    <div class="team">Real Madrid 🇪🇸 x Liverpool 🏴</div>
+    <div class="score">1 - 1</div>
+    <div class="status">Intervalo</div>
+  </div>
+
+  <!-- Você pode duplicar os blocos .game para mais jogos -->
+</body>
+</html>
+```
+
+---
+
+✅ Próximo passo:
+1. Copie esse conteúdo para um arquivo chamado `index.html`.
